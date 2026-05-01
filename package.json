@@ -1,0 +1,15 @@
+{
+  "name": "node-deploy-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "dotenv": "^16.0.0"
+  }
+}
